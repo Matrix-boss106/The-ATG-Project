@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Community — Cycle Hypothesis</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+<nav class="navbar">
+  <div class="nav-logo">Cycle Hypothesis</div>
+
+  <button class="nav-toggle" onclick="toggleNav()">☰</button>
+
+  <ul class="nav-menu" id="navMenu">
+    <li class="dropdown">
+      <a href="index.html">Home ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="index.html#question">The Question</a></li>
+        <li><a href="index.html#framework">Framework</a></li>
+        <li><a href="index.html#karma">Karma</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="about.html">About ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="about.html#project">The Project</a></li>
+        <li><a href="about.html#hypothesis">The Hypothesis</a></li>
+        <li><a href="about.html#disclaimer">Disclaimer</a></li>
+      </ul>
+    </li>
+
+    <li><a href="community.html">Community</a></li>
+    <li><a href="contact.html">Contact</a></li>
+
+    <li>
+      <input type="text" class="nav-search" placeholder="Search ideas…">
+    </li>
+  </ul>
+</nav>
+
+<!-- NAVBAR HERE -->
+
+<main class="page">
+
+<section class="section">
+  <h1>Community Thoughts</h1>
+  <p>
+    Share interpretations, critiques, or alternate perspectives.
+    This space values curiosity over certainty.
+  </p>
+
+  <div class="post-box">
+    <textarea placeholder="Share your thought..."></textarea>
+    <button onclick="addPost()">Post</button>
+  </div>
+
+  <div id="posts" class="posts"></div>
+</section>
+
+</main>
+<footer>
+    <p>
+        Began as a conversation between friends.
+        Continues as an open question.
+    </p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

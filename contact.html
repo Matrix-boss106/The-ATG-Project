@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact — Cycle Hypothesis</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+<nav class="navbar">
+  <div class="nav-logo">Cycle Hypothesis</div>
+
+  <button class="nav-toggle" onclick="toggleNav()">☰</button>
+
+  <ul class="nav-menu" id="navMenu">
+    <li class="dropdown">
+      <a href="index.html">Home ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="index.html#question">The Question</a></li>
+        <li><a href="index.html#framework">Framework</a></li>
+        <li><a href="index.html#karma">Karma</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="about.html">About ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="about.html#project">The Project</a></li>
+        <li><a href="about.html#hypothesis">The Hypothesis</a></li>
+        <li><a href="about.html#disclaimer">Disclaimer</a></li>
+      </ul>
+    </li>
+
+    <li><a href="community.html">Community</a></li>
+    <li><a href="contact.html">Contact</a></li>
+
+    <li>
+      <input type="text" class="nav-search" placeholder="Search ideas…">
+    </li>
+  </ul>
+</nav>
+
+<!-- NAVBAR HERE -->
+
+<main class="page">
+
+<section class="section">
+  <h1>Contact Us</h1>
+  <p>
+    Questions, critiques, or ideas?
+    Reach out — this project grows through discussion.
+  </p>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<section class="section dark">
+  <h2>Join the Community</h2>
+  <p>
+    If you'd like to participate in discussions or future experiments,
+    let us know.
+  </p>
+</section>
+
+</main>
+<footer>
+    <p>
+        Began as a conversation between friends.
+        Continues as an open question.
+    </p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
